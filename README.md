@@ -14,4 +14,8 @@
 
 ---
 
-*實驗儀器照片將附於本文件。*
+## 四、實驗儀器照片
+
+![Scintrex CG-6 相對重力儀](images/IMG_1403.jpeg)
+
+> 將照片檔案 `IMG_1403.jpeg` 上傳至 Repository 的 `images/` 資料夾後，即可在此顯示。
